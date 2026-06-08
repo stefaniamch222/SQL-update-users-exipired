@@ -1,14 +1,23 @@
-# Python cache files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Operating system files
+# Exclude system files and temporary files
 .DS_Store
 Thumbs.db
+*.log
+*.tmp
+*.bak
 
-# Virtual environments (if you use them later)
-venv/
-env/
+# Exclude environment configurations
 .env
+.env.*
+*.local
+
+# Exclude dependency folders (common example)
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Exclude IDE and project files
+.vscode/
+.idea/
+*.swp
+*.swo
